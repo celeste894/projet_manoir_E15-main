@@ -5,11 +5,8 @@ def page27(gameState: dict) -> int:
     """Page 27 : L'office du majordome — obtention de la Clé d'Argent et du 2e chiffre."""
     res: int = -2
 
-    print("Vous atteignez l'office du majordome. Une fiole rouge brille sur l'étagère (+3 PV).")
-    gameState["vie"] = gameState["vie"] + 3
-    if gameState["vie"] > gameState["vie_max"]:
-        gameState["vie"] = gameState["vie_max"]
-
+    print("Vous atteignez l'office du majordome.")
+    
     if "Clé d'Argent" not in gameState["inventaire"]:
         gameState["inventaire"].append("Clé d'Argent")
     gameState["indices"]["chiffre_2"] = "0"
