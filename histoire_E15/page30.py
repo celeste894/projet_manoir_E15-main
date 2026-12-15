@@ -9,8 +9,8 @@ def page30(gameState: dict) -> int:
     ascii_fantome()
     print("Un fantôme à lunettes flotte devant la bibliothèque :")
     print("« Halte ! Si A est Vrai et B est Faux, que vaut (A and not B) ? »")
-    print("1 - Vrai (True)")
-    print("2 - Faux (False)")
+    print("1 - Vrai")
+    print("2 - Faux")
     choix: str = demander_choix(["1", "2"])
 
     if choix == "1":

@@ -1,4 +1,3 @@
-from ASCII.ascii_prof import ascii_prof
 from OUTILS.saisie import demander_choix
 
 
@@ -10,7 +9,6 @@ def page35(gameState: dict) -> int:
     print("Elle possède une matrice mémoire de 3 lignes par 3 colonnes.")
 
     if gameState["prof_present"]:
-        ascii_prof()
         print("Votre prof d'info ajuste ses lunettes : « Facile ! Activez la case (2, 2) et la case (2, 3) ! »")
     elif "notes de Turing" in gameState["inventaire"]:
         print("Grâce à vos notes : il faut allumer les cases (ligne 2, colonne 2) et (ligne 2, colonne 3).")

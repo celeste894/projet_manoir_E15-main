@@ -12,7 +12,6 @@ def page26(gameState: dict) -> int:
     print("Momie: Pour cela tu n'auras que 3 chances. A vos crayons! Je pense qu'une feuille serait bien utile.")
     ascii_turingmachine()
     if gameState["prof_present"]:
-            ascii_prof()
             print("Heuresement que vous êtes accompagnez du prof d'info. En plus d'être beau, il est aussi très intelligent.")
             print("Celui-ci ajuste ses lunettes (s'il en a): « Facile ! En 2 secondes c'est plié, le code est 345 »")
     print("Momie: Alors, as-tu réussi à trouver le bon code?")
