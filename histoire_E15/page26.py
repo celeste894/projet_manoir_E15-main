@@ -10,10 +10,24 @@ def page26(gameState: dict) -> int:
     print("Intrigué vous l'ouvrez, un immense tas de papier toilettes longe sur le sol.")
     print("Le tas commence à bouger et se retourne. C'est enfaite une momie qui vous fait face.")
     print("Elle a l'air en colère, tu as marché sur le PQ")
-    print("Momie: Si tu veux me remettre de bonne humeur et que je te laisse passer il va falloir trouver le bon code à cette Turing machine.")
-    print("Je suis une ancienne mamie codeuse et j'adore résoudre des nightmare.")
+    print("Momie: Je suis une ancienne mamie codeuse et j'adore résoudre des nightmare, malheursement j'ai été transformée en momie.")
+    print("Momie: Il va falloir trouver le bon code à cette Turing machine pour me délivrer sinon c'est toi qui va vivre un nightmare.")
+    print("Pour cela tu n'auras que 3 chances.")
     ascii_turingmachine()
-    print("Que")
+    print("Alors, as-tu réussi à trouver le bon code?")
+    i: int=0
+    while i != 3:
+        choix: str = input("> ")
+        if choix == "109":
+            print(f"Bien joué! C'est la 1ère fois que l'énigme a été résolue.")
+            i=3
+        else:
+            print("Réponse invalide.")
+            i=i+1
+            print("Il vous reste plus que", 3-i ,"tentatives")
+            gameState["vie"] = gameState["vie"] - 1
+            print(f"Votre vie passe à {gameState['vie']}.")
+    print("Vous pouvez passer à la porte suivante.")
 
 
     res = 27
