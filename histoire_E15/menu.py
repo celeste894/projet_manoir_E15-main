@@ -21,8 +21,8 @@ def menu() -> dict:
 
     # Choix du mode de difficulté pour ajuster les statistiques de départ
     print("\nChoisissez votre niveau de difficulté :")
-    print("1 - Explorateur (15 PV, 7 Force)")
-    print("2 - Cauchemar   (11 PV, 6 Force)")
+    print("1 - Explorateur (23 PV, 7 Force)")
+    print("2 - Cauchemar   (16 PV, 6 Force)")
     difficulte: str = demander_choix(["1", "2"])
 
     vie_depart: int = 15
