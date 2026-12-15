@@ -1,7 +1,7 @@
 from ASCII.ascii_manoir import ascii_manoir
 from OUTILS.saisie import demander_choix
 
-
+      
 def page2(gameState: dict) -> int:
     """Page 2 : Arrivée devant le manoir et fermeture de la porte d'entrée."""
     res: int = -2
