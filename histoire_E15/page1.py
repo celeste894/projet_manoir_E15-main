@@ -8,8 +8,8 @@ def page1(gameState: dict) -> int:
     print(f"{gameState['nom']}, nous sommes le 31 octobre à 23h30...")
     print("Vous êtes devant la forêt qui mène à un manoir abandonné, réputé hanté.")
     print("Que décidez-vous de faire ?")
-    print("2 - Retourner chez vous au chaud regarder un film")
-    print("1 - Aller dans la forêt vers le manoir")
+    print("1 - Retourner chez vous au chaud regarder un film")
+    print("2 - Aller dans la forêt vers le manoir")
     choix: str = demander_choix(["1", "2"])
 
     if choix == "1":
