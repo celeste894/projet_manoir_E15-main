@@ -11,15 +11,17 @@ def page26(gameState: dict) -> int:
     print("Le tas commence à bouger et se retourne. C'est enfaite une momie qui vous fait face.")
     print("Elle a l'air en colère, tu as marché sur le PQ")
     print("Momie: Je suis une ancienne mamie codeuse et j'adore résoudre des nightmare, malheursement j'ai été transformée en momie.")
-    print("Momie: Il va falloir trouver le bon code à cette Turing machine pour me délivrer sinon c'est toi qui va vivre un nightmare.")
-    print("Pour cela tu n'auras que 3 chances.")
+    print("Momie: Il va falloir trouver le bon code à cette Turing machine pour me délivrer sinon c'est toi qui vas vivre un nightmare.")
+    print("Pour cela tu n'auras que 3 chances. A vos crayons! Je pense qu'une feuille serait bien utile")
     ascii_turingmachine()
     print("Alors, as-tu réussi à trouver le bon code?")
     i: int=0
     while i != 3:
         choix: str = input("> ")
-        if choix == "109":
-            print(f"Bien joué! C'est la 1ère fois que l'énigme a été résolue.")
+        if choix == "345":
+            print(f"Bien joué! C'est la 1ère fois que cette turing machine a été résolue.")
+            print("Je suis enfin délivrée du sort qui m'abattait depuis des siècles")
+            print("(Eh oui, vous ne pensiez pas qu'il y avait déjà des turing à l'époque des pharaons, eh bien maintenant vous savez)")
             i=3
         else:
             print("Réponse invalide.")
