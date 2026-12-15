@@ -80,15 +80,9 @@ def combat_chauve_souris(gameState: dict) -> bool:
     return res
 
 
-def combat_vampire(gameState: dict) -> bool:
-    """Lance un combat contre un vampire mineur."""
-    monstre: dict = {"nom": "Vampire mineur", "vie": 12, "force": 4}
-    res: bool = combat(gameState, monstre)
-    return res
-
 
 def combat_dragon(gameState: dict) -> bool:
     """Lance un combat contre le dragon gardien de la tour."""
-    monstre: dict = {"nom": "Dragon du Manoir", "vie": 18, "force": 5}
+    monstre: dict = {"nom": "Dragon du Manoir", "vie": 13, "force": 5}
     res: bool = combat(gameState, monstre)
     return res
