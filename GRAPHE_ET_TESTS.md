@@ -51,7 +51,7 @@ python moteur.py histoire_E15
   - `page38` -> `page39` (victoire Dragon) | `-1` (défaite)
   - `page39` -> `page5` (obtient `Clé d'Or` + `chiffre_3 = "9"`)
 - **Portail Final & Fins (Pages 40 à 45) :**
-  - `page40` -> `page41` (si 3 clés réunies) | `page44` (si géant) | `page5` (si clés manquantes)
+  - `page40` -> `page41` (si 3 clés, Dragon vaincu et Turing résolu) | `page42` (si 3 clés sans ces deux conditions) | `page44` (si géant) | `page5` (si clés manquantes)
   - `page41` -> `page42` (Fin 1) | `page43` (Fin 2 : Dragon + Turing) | `page44` (Fin 3 : Géant) | `-1` (3 erreurs de code)
   - `page42` -> `0`
   - `page43` -> `0`
