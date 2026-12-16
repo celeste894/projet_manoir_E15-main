@@ -28,8 +28,8 @@ def menu() -> dict:
     vie_depart: int = 15
     force_depart: int = 7
     if difficulte == "2":
-        vie_depart = 11
-        force_depart = 6
+        vie_depart = 23
+        force_depart = 7
 
     # Création du dictionnaire principal gameState (types primitifs + listes + dictionnaires)
     res: dict = {
