@@ -3,11 +3,11 @@ from OUTILS.epreuves import poser_enigme_chiffre
 
 
 def page9(gameState: dict) -> int:
-    """Page 9 : L'antre du Sphinx et son énigme en 3 essais maximum."""
+    """Page 9 : La caverne du Sphinx et son énigme en 3 essais maximum."""
     res: int = -2
 
     ascii_sphinx()
-    print("Un Sphinx de pierre prend vie et vous barre le passage !")
+    print("Le Sphinx de Thèbes prend vie et vous barre le passage !")
     print("« Réponds à ma devinette en 3 essais maximum, ou subis ma colère ! »")
 
     question: str = "Quel est le nombre préféré des vampires ?"

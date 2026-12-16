@@ -3,7 +3,7 @@ def page14(gameState: dict) -> int:
     res: int = -2
 
     print("Vous sprintez à toute vitesse ! La créature vous griffe l'épaule (-3 PV),")
-    print("mais vous parvenez à glisser sous la herse jusqu'à la salle suivante.")
+    print("mais vous parvenez à glisser dans un trou menant à la salle suivante.")
     gameState["vie"] = gameState["vie"] - 3
 
     if gameState["vie"] <= 0:

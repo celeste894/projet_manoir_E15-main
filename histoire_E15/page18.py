@@ -6,7 +6,7 @@ def page18(gameState: dict) -> int:
 
     ascii_draculora()
     print("Une jeune femme pâle surgit derrière un rideau :")
-    print("« Aidez-moi ! Je suis Laura Dracu, enfermée ici depuis des heures ! »")
+    print("« Aidez-moi ! Je suis Laura Dracu, enfermée ici depuis des siècles ! »")
     print(f"« Si nous faisons équipe, {gameState['nom']}, nous sortirons plus vite. »")
     print("1 - Accepter de faire équipe avec elle")
     print("2 - Refuser prudemment et fouiller votre poche")

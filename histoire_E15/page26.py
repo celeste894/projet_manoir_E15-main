@@ -30,8 +30,8 @@ def page26(gameState: dict) -> int:
         choix: str = input("> ")
         if choix == "345":
             print(f"Momie: Bien joué! C'est la 1ère fois que cette turing machine a été résolue.")
-            print("Momie: Je suis enfin délivrée du sort qui m'abattait depuis des siècles")
-            print("(Eh oui, vous ne pensiez pas qu'il y avait déjà des turing à l'époque des pharaons, eh bien maintenant vous savez)")
+            print("(La momie se transforme soudain en une vielle petite mamie toute mimi")
+            print("Mamie: Je suis enfin délivrée du sort qui m'abattait!")
             i=3
         else:
             print("Réponse invalide.")
