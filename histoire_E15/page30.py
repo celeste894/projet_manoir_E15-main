@@ -3,7 +3,7 @@ from OUTILS.saisie import demander_choix
 
 
 def page30(gameState: dict) -> int:
-    """Page 30 : Épreuve de logique booléenne avec le fantôme bibliothécaire."""
+    """Page 30 : Épreuve de logique du fantôme bibliothécaire."""
     res: int = -2
 
     ascii_fantome()
