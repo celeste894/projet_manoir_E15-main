@@ -2,7 +2,7 @@ from OUTILS.saisie import demander_choix
 
 
 def page21(gameState: dict) -> int:
-    """Page 21 : La cuisine enchantée et les deux muffins magiques."""
+    """Page 21 : La cuisine avec les deux muffins magiques."""
     res: int = -2
 
     print("Vous entrez dans une immense cuisine. Un lapin blanc file dans une grille d'aération !")

@@ -2,7 +2,7 @@ from OUTILS.saisie import demander_choix
 
 
 def page39(gameState: dict) -> int:
-    """Page 39 : Trésor de la tour — obtention de la Clé d'Or et du 3e chiffre."""
+    """Page 39 : Tour — obtention de la Clé d'Or et du 3e chiffre."""
     res: int = -2
 
     print("Derrière le dragon vaincu brille un piédestal doré !")

@@ -3,11 +3,11 @@ from OUTILS.combat import combat_dragon
 
 
 def page38(gameState: dict) -> int:
-    """Page 38 : Affrontement contre le Dragon du Manoir."""
+    """Page 38 : Affrontement contre le Dragon."""
     res: int = -2
 
     ascii_dragon()
-    print("Le Dragon du Manoir déploie ses ailes et crache une gerbe d'étincelles !")
+    print("Le Dragon du Manoir déploie ses ailes et crache du feu !")
     victoire: bool = combat_dragon(gameState)
 
     if victoire:

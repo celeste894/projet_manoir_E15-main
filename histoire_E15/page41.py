@@ -2,7 +2,7 @@ from OUTILS.epreuves import poser_enigme_chiffre
 
 
 def page41(gameState: dict) -> int:
-    """Page 41 : Épreuve du digicode final à 3 chiffres et orientation vers la fin."""
+    """Page 41 : Épreuve du digicode final qui mène la fin."""
     res: int = -2
     reussite: bool = poser_enigme_chiffre("Entrez le code secret à 3 chiffres :","666", 3)
 

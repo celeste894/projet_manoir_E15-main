@@ -2,7 +2,7 @@ from OUTILS.saisie import demander_choix
 
 
 def page40(gameState: dict) -> int:
-    """Page 40 : Vérification des trois clés devant le Portail Principal."""
+    """Page 40 : Vérification des trois clés."""
     res: int = -2
 
     cles_requises: list = ["Clé de Fer", "Clé d'Argent", "Clé d'Or"]

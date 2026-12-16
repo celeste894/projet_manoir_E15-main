@@ -2,6 +2,7 @@ from OUTILS.saisie import demander_choix
 from ASCII.ascii_draculora import ascii_draculora
 
 def page18(gameState: dict) -> int:
+    "Test de confiance"
     res: int= -2
 
     ascii_draculora()

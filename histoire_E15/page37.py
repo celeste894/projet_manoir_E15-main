@@ -2,7 +2,7 @@ from OUTILS.saisie import demander_choix
 
 
 def page37(gameState: dict) -> int:
-    """Page 37 : Antichambre de la tour et possibilité d'utiliser la trousse de soin."""
+    """Page 37 : Antichambre de la tour."""
     res: int = -2
 
     print("Vous arrivez au sommet de la tour. Une chaleur intense émane de la salle voisine.")
