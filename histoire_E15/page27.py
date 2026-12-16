@@ -9,10 +9,10 @@ def page27(gameState: dict) -> int:
     
     if "Clé d'Argent" not in gameState["inventaire"]:
         gameState["inventaire"].append("Clé d'Argent")
-    gameState["indices"]["chiffre_2"] = "0"
+    gameState["indices"]["chiffre_2"] = "6"
 
     print("Vous récupérez : [Clé d'Argent] !")
-    print("Gravé sous un plateau en argent, vous lisez le 2e chiffre du code : 0")
+    print("Gravé sous un plateau en argent, vous lisez le 2e chiffre du code : 6")
     print("\n1 - Prendre le couloir Est pour revenir vers le hall")
     choix: str = demander_choix(["1"])
     if choix == "1":

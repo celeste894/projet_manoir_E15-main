@@ -8,10 +8,10 @@ def page15(gameState: dict) -> int:
     print("Vous découvrez un coffre en fer forgé au milieu de la pièce.")
     if "Clé de Fer" not in gameState["inventaire"]:
         gameState["inventaire"].append("Clé de Fer")
-    gameState["indices"]["chiffre_1"] = "1"
+    gameState["indices"]["chiffre_1"] = "6"
 
     print("Vous obtenez : [Clé de Fer] !")
-    print("Gravé sur le couvercle, vous lisez le 1er chiffre du code final : 1")
+    print("Gravé sur le couvercle, vous lisez le 1er chiffre du code final : 6")
     print("\n1 - Emprunter l'escalier de service pour remonter")
     choix: str = demander_choix(["1"])
     if choix == "1":
