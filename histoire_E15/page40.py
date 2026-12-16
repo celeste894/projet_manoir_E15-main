@@ -15,8 +15,15 @@ def page40(gameState: dict) -> int:
 
     if len(cles_manquantes) == 0:
         print("Vous insérez la Clé de Fer, la Clé d'Argent et la Clé d'Or dans les trois serrures !")
-        print("CLAC-CLAC-CLAC ! Les trois verrous tombent, dévoilant un digicode final.")
-        res = 41
+        if gameState["taille"] == "geante":
+            print("CLAC-CLAC-CLAC ! Le portail s'ouvre, mais vous n'avez pas besoin de passer par le cadenas.")
+            res = 44
+        elif "dragon_vaincu" in gameState["inventaire"] and "turing_resolu" in gameState["inventaire"]:
+            print("CLAC-CLAC-CLAC ! Les trois verrous tombent, dévoilant un cadenas magique.")
+            res = 41
+        else:
+            print("Les trois verrous tombent. Le portail s'ouvre, mais le cadenas magique reste inaccessible.")
+            res = 42
     else:
         print(f"Le portail reste bloqué ! Il vous manque : {cles_manquantes}")
         if gameState["taille"] == "geante":
