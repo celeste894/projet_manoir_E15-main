@@ -19,5 +19,5 @@ def page4(gameState: dict) -> int:
     choix: str = demander_choix(["1"])
     if choix == "1":
         res = 5
-
+        
     return res
