@@ -9,7 +9,7 @@ def page9(gameState: dict) -> int:
     print("« Réponds à ma devinette en 3 essais maximum, ou subis ma colère ! »")
 
     question: str = "Quel est le nombre préféré des vampires ?"
-    reussite: bool = poser_enigme_chiffre(question, "109" , "100" , 3)
+    reussite: bool = poser_enigme_chiffre(question,"100", 3)
 
     if reussite:
         print("Le Sphinx incline la tête : « Bravo, mortel. Passe ! »")

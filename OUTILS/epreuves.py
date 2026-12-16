@@ -84,6 +84,7 @@ def poser_enigme_chiffre(question: str, reponse_attendue: str, max_essais: int) 
     return res
 
 
+
 def activer_case_grille(grille: list, indice_ligne: int, indice_colonne: int) -> None:
     """
     Modifie une case précise dans une liste de listes (ruban 3x3 de Turing)
