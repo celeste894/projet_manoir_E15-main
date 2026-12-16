@@ -12,7 +12,7 @@ def afficher_statut(gameState: dict) -> None:
         gameState (dict) : dictionnaire principal contenant l'état de la partie.
     """
     print("-" * 55)
-    print(f"Joueur : {gameState['nom']} | PV : {gameState['vie']}/{gameState['vie_max']} | "
+    print(f"Joueur : {gameState['nom']} | PV : {gameState['vie']} | "
           f"Force : {gameState['force']} | Taille : {gameState['taille']}")
     print(f"Inventaire : {gameState['inventaire']}")
     print(f"Code découvert : [{gameState['indices']['chiffre_1']} - "

@@ -6,8 +6,6 @@ def page33(gameState: dict) -> int:
     print("Vous apprenez aussi le point faible des dragons (+2 Force) !")
     gameState["force"] = gameState["force"] + 2
     gameState["vie"] = gameState["vie"] + 2
-    if gameState["vie"] > gameState["vie_max"]:
-        gameState["vie"] = gameState["vie_max"]
 
     res = 34
     return res
