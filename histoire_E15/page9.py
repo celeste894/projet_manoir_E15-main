@@ -1,4 +1,3 @@
-from ASCII.ascii_sphinx import ascii_sphinx
 from OUTILS.epreuves import poser_enigme_chiffre
 
 
