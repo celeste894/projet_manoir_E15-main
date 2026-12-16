@@ -25,17 +25,16 @@ def menu() -> dict:
     print("2 - Cauchemar   (16 PV, 6 Force)")
     difficulte: str = demander_choix(["1", "2"])
 
-    vie_depart: int = 15
+    vie_depart: int = 23
     force_depart: int = 7
     if difficulte == "2":
-        vie_depart = 23
-        force_depart = 7
+        vie_depart = 16
+        force_depart = 6
 
     # Création du dictionnaire principal gameState (types primitifs + listes + dictionnaires)
     res: dict = {
         "nom": nom,
         "vie": vie_depart,
-        "vie_max": vie_depart,
         "force": force_depart,
         "taille": "normale",
         "prof_present": False,
