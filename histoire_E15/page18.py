@@ -3,7 +3,7 @@ from ASCII.ascii_draculora import ascii_draculora
 
 def page18(gameState: dict) -> int:
     """Page 18 : Rencontre avec Draculora dans la galerie."""
-    res: int = -2
+    res: int= -2
 
     ascii_draculora()
     print("Une jeune femme pâle surgit derrière un rideau :")
@@ -17,5 +17,5 @@ def page18(gameState: dict) -> int:
         res = 19
     else:
         res = 20
-        
+
     return res
